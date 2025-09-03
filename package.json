@@ -1,0 +1,32 @@
+{
+  "name": "wwebjs-logger",
+  "version": "1.0.0",
+  "description": "A small personal experiment that uses [whatsapp-web.js](https://github.com/pedroslopez/whatsapp-web.js) for logging incoming message info on the terminal.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/100Nothing/wwebjs-logger.git"
+  },
+  "keywords": [
+    "whatsapp",
+    "whatsapp-web.js",
+    "logger",
+    "terminal",
+    "qrcode",
+    "experimental"
+  ],
+  "author": "100Nothing",
+  "license": "MIT",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/100Nothing/wwebjs-logger/issues"
+  },
+  "homepage": "https://github.com/100Nothing/wwebjs-logger#readme",
+  "dependencies": {
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.33.2"
+  }
+}
