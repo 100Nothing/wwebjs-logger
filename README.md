@@ -71,6 +71,8 @@ Files:      1 - image/jpeg
 ---
 ```
 
+> Keep in mind that the timezone is saved in a const (```const timeZone``` after required imports) inside the code and can be changed at any time to fit your local timezone.
+
 ---
 
 ## Saving Media (optional)
